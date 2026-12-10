@@ -1,0 +1,17 @@
+/* Alternate main content backgrounds: dark, light, dark, light, dark, light. */
+.reviews{background:#151512;color:#fff}
+.reviews .eyebrow.dark{color:var(--yellow)}
+.reviews .eyebrow.dark>span{background:var(--yellow)}
+.reviews .section-heading>p:last-child{color:#b3b2a9}
+.reviews-score>span:last-child{color:#c2c0b8}
+.reviews-link{color:var(--yellow);border-color:#9a7914}
+.reviews .reveal{opacity:1;transform:none}
+.reviews .review-card>p{color:#171714}
+.reviews .review-card footer b{color:#171714}
+.contact{background:var(--paper);color:var(--ink)}
+.contact-copy h2 em{color:#9b7400}
+.contact-copy>p:not(.eyebrow){color:#68675f}
+.contact-details small{color:#77766e}
+.contact-details b{color:#272620}
+.light-link{color:#272620;border-color:#9a7914}
+.light-link span{color:#8e6a03}

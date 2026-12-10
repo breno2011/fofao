@@ -1,0 +1,146 @@
+/* Mobile-only Hero layout. Desktop and tablet rules remain in styles.css. */
+@media (max-width: 560px) {
+  .hero {
+    height: auto;
+    min-height: clamp(540px, calc(100vh - 99px), 740px);
+    min-height: clamp(540px, calc(100svh - 99px), 740px);
+    max-height: none;
+    padding-bottom: 34px;
+  }
+
+  .hero-photo {
+    left: -18%;
+    width: 118%;
+    opacity: .54;
+    background-position: 62% center;
+  }
+
+  .hero-shade {
+    background:
+      linear-gradient(90deg, #10100fee 0%, #10100fc9 50%, #10100f58 100%),
+      linear-gradient(0deg, #10100fa8 0%, transparent 62%);
+  }
+
+  .hero-content {
+    height: auto;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding-top: clamp(28px, 6vh, 42px);
+    padding-bottom: 8px;
+  }
+
+  .hero-copy {
+    width: 100%;
+    max-width: none;
+    padding: 0;
+  }
+
+  .hero h1 {
+    max-width: 100%;
+    font-size: clamp(33px, 9vw, 39px);
+    line-height: .99;
+    letter-spacing: -.2px;
+    margin-bottom: 14px;
+    text-wrap: balance;
+  }
+
+  .hero-lede {
+    max-width: 100%;
+    font-size: 12px;
+    line-height: 1.55;
+    margin-bottom: 17px;
+  }
+
+  .hero-actions {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    width: min(100%, 300px);
+    gap: 10px;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+    min-height: 45px;
+    padding: 0 14px;
+    font-size: 9px;
+    gap: 9px;
+  }
+
+  .hero-points {
+    position: static;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: start;
+    gap: 8px;
+    margin: 22px 0 0;
+  }
+
+  .hero-points > div {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    font-size: 8px;
+    line-height: 1.35;
+  }
+
+  .hero-points b {
+    font-size: 17px;
+    line-height: 1;
+  }
+
+  .hero-stamp {
+    position: static;
+    align-self: flex-end;
+    flex: none;
+    width: 58px;
+    height: 58px;
+    margin: 16px 0 0;
+    transform: rotate(-9deg);
+  }
+
+  .hero-stamp:before {
+    inset: 5px;
+  }
+
+  .hero-stamp strong {
+    font-size: 15px;
+  }
+
+  .hero-stamp span {
+    font-size: 5px;
+    line-height: 1.35;
+    margin-top: 2px;
+  }
+
+  .scroll-cue {
+    bottom: 11px;
+    left: 18px;
+    max-width: calc(100% - 145px);
+    white-space: nowrap;
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+
+  .scroll-cue span {
+    margin-left: 4px;
+    font-size: 13px;
+  }
+
+  .whatsapp-float {
+    right: 10px;
+    bottom: 10px;
+    min-height: 40px;
+    height: 40px;
+    padding: 0 11px;
+    gap: 6px;
+    font-size: 9px;
+  }
+
+  .whatsapp-float span {
+    font-size: 15px;
+  }
+}

@@ -1,0 +1,23 @@
+/* Shared SVG icon treatment. Uses currentColor so icons follow the existing palette. */
+.icon-library{position:absolute;width:0;height:0;overflow:hidden}
+.icon{display:inline-block;width:1em;height:1em;flex:none;vertical-align:-.15em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.icon-brand{width:1.1em;height:1.1em;stroke-width:1.8}
+.icon-star{fill:currentColor;stroke:none}
+.icon-service{width:23px;height:23px;vertical-align:middle}
+.hero-points b .icon{width:1em;height:1em}
+.benefits div b .icon{width:12px;height:12px}
+.about-caption>span .icon{width:22px;height:22px}
+.rating-mini .icon{width:11px;height:11px;margin-right:2px}
+.stars,.score-stars{display:inline-flex;align-items:center;gap:2px;letter-spacing:0}
+.stars .icon{width:13px;height:13px}
+.score-stars .icon{width:18px;height:18px}
+.contact-details>a>.contact-icon{width:37px;height:37px;display:grid;place-items:center;flex:none}
+.contact-details>a>.contact-icon .icon{width:17px;height:17px}
+.map-label>.contact-icon{grid-row:span 2;display:grid;place-items:center;color:#b28a11;font-size:19px}
+.map-label>.contact-icon .icon{width:19px;height:19px}
+.btn .icon{width:1em;height:1em}
+.text-link .icon{color:#8e6a03}
+.light-link .icon{color:var(--yellow)}
+.price-option .icon{width:12px;height:12px;color:var(--yellow)}
+.footer-bottom a .icon{color:var(--yellow);margin-left:7px}
+.whatsapp-float .icon-brand{width:16px;height:16px}

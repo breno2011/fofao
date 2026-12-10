@@ -4,7 +4,7 @@ Site responsivo desenvolvido como projeto independente. Abra `index.html` no nav
 
 ## Arquivos
 - `index.html` — estrutura e conteúdo das seções.
-- `styles.css`, `brand-overrides.css`, `pricing-table.css`, `section-colors.css` e `brand-header.css` — identidade visual responsiva, logotipo no cabeçalho, tabela de preços e alternância de seções.
+- `styles.css`, `brand-overrides.css`, `pricing-table.css`, `section-colors.css`, `brand-header.css` e `hero-mobile.css`, `icons.css` — identidade visual responsiva, logotipo no cabeçalho, tabela de preços, alternância de seções e ajustes mobile da Hero.
 - `script.js` — menu móvel, animações de entrada e ano do rodapé.
 - `assets/logo-fofao-transparent.png` — versão transparente fornecida pelo cliente. O arquivo original também foi preservado.
 

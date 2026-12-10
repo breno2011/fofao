@@ -1,4 +1,4 @@
-/* Hero reference background with a dedicated mobile crop. */
+/* Full-screen mobile background using the existing car image. */
 .hero-photo {
   left: 0;
   right: 0;
@@ -15,29 +15,30 @@
 
 @media (max-width: 560px) {
   .hero {
-    height: auto;
-    min-height: clamp(540px, calc(100vh - 99px), 740px);
-    min-height: clamp(540px, calc(100svh - 99px), 740px);
+    height: calc(100svh - 99px);
+    min-height: 540px;
     max-height: none;
-    padding-bottom: 34px;
+    padding-bottom: 0;
   }
 
   .hero-photo {
     left: 0;
     right: 0;
-    top: auto;
-    bottom: 26px;
-    width: 100%;
-    height: clamp(260px, 75vw, 300px);
+    top: 0;
+    bottom: 0;
+    width: auto;
+    height: auto;
     opacity: 1;
     background-image: url('assets/hero-reference.jpg');
-    background-position: center;
-    background-size: contain;
+    background-position: 60% center;
+    background-size: cover;
     background-repeat: no-repeat;
   }
 
   .hero-shade {
-    background: none;
+    background:
+      linear-gradient(180deg, #10100ff5 0%, #10100fe8 27%, #10100fb8 45%, #10100f52 67%, #10100f30 100%),
+      linear-gradient(90deg, #10100f98 0%, #10100f54 43%, transparent 84%);
   }
 
   .hero-content {
@@ -46,8 +47,8 @@
     display: flex;
     flex-direction: column;
     align-items: stretch;
-    padding-top: clamp(28px, 6vh, 42px);
-    padding-bottom: clamp(210px, 58vw, 245px);
+    padding-top: clamp(22px, 5svh, 36px);
+    padding-bottom: 8px;
   }
 
   .hero-copy {
@@ -119,6 +120,10 @@
     height: 58px;
     margin: 16px 0 0;
     transform: rotate(-9deg);
+  }
+
+  .hero-stamp {
+    display: none;
   }
 
   .hero-stamp:before {
